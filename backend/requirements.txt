@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+bcrypt
+PyJWT
+pydantic-settings
+email-validator
+youtube-transcript-api
+google-genai
+chromadb
+edge-tts
+pytest
+httpx
